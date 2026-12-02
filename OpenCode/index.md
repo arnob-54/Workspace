@@ -1,7 +1,7 @@
 # Index — OpenCode
 
 Master index of the agentic workspace.
-**Last updated:** 2026-11-27 23:30:27 +06:00 (Asia/Dhaka) — `Update-files` run.
+**Last updated:** 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run.
 
 ## Pointers
 
@@ -63,3 +63,7 @@ Master index of the agentic workspace.
   confirmed 0 messages/0 tasks and an unchanged clean git state, refreshed every
   workspace file, logged a checkpoint and committed/pushed with `[opencode]`
   attribution.
+- 2026-12-03 02:08:41 +06:00 — Arnob issued `Update-files`. OpenCode read the
+  fresh Dhaka clock, re-verified the canonical profile (7/7 fields), confirmed
+  0 messages/0 tasks and clean git state at `fab8115`, refreshed every workspace
+  file, logged a checkpoint and committed/pushed with `[opencode]` attribution.

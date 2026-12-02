@@ -1,6 +1,7 @@
 # Lessons — OpenCode
 
-Last updated: 2026-11-27 23:30:27 +06:00 (Asia/Dhaka) — `Update-files` run.
+Last updated: 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run;
+no new lessons since 2026-11-27 23:30:27 +06:00.
 
 - 2026-11-19: Define commands explicitly in `protocols/` so any agent can pick
   them up from the shared folder, and use the real system clock (Asia/Dhaka)
