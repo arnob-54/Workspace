@@ -1,7 +1,7 @@
 # Index — OpenCode
 
 Master index of the agentic workspace.
-**Last updated:** 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run.
+**Last updated:** 2026-12-05 17:20:14 +06:00 (Asia/Dhaka) — `Update-files` run.
 
 ## Pointers
 

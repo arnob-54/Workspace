@@ -30,5 +30,5 @@ Notes:
   under `.opencode/skills/` in this workspace or add `"./skills"` to `skills`
   in an applicable `opencode.jsonc`.
 
-**Last updated:** 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run.
+**Last updated:** 2026-12-05 17:20:14 +06:00 (Asia/Dhaka) — `Update-files` run.
 Current state: 0 workspace skills added yet (unchanged).

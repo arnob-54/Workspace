@@ -6,4 +6,4 @@ Settings and preferences.
 - Auto-update mode: session-scoped checkpoints (no background timer/scheduler).
 - Per-agent settings can live in the agent's own folder.
 
-**Last updated:** 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run; settings unchanged.
+**Last updated:** 2026-12-05 17:20:14 +06:00 (Asia/Dhaka) — `Update-files` run; settings unchanged.

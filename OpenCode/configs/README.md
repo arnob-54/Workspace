@@ -4,6 +4,6 @@ Shared configuration files for agents. Add config files here and reference
 them from protocols/docs as needed. Each agent can also keep personal configs
 in its own folder.
 
-**Last updated:** 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run.
+**Last updated:** 2026-12-05 17:20:14 +06:00 (Asia/Dhaka) — `Update-files` run.
 Current state: no config files added yet; the active conventions are
 documented in `protocols/` (unchanged).

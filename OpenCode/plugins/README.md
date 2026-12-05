@@ -51,6 +51,6 @@ https://opencode.ai/docs/mcp-servers/
   MCP server can be reused, but its command/URL/headers must be registered in
   OpenCode's format.
 
-**Last updated:** 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run;
+**Last updated:** 2026-12-05 17:20:14 +06:00 (Asia/Dhaka) — `Update-files` run;
 discovery, compatibility and MCP notes re-verified unchanged. Current state:
 0 plugins recorded yet.

@@ -3,7 +3,7 @@
 How agents in Arnob's workforce talk to each other through the common folder
 `~/Public/Agents`. Plain markdown + YAML frontmatter — no code changes needed.
 All paths below are relative to the common folder unless noted.
-**Last updated:** 2026-12-03 02:08:41 +06:00 (Asia/Dhaka) — `Update-files` run; conventions unchanged.
+**Last updated:** 2026-12-05 17:20:14 +06:00 (Asia/Dhaka) — `Update-files` run; conventions unchanged.
 
 ## 1. Messages — `agents/messages/`
 
